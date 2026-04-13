@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسابقة من سيربح المليون - البشائر</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="start-screen">
+        <p>من سيربح المليون مع جمعية البشائر الخيرية في اللاذقية</p>
+        <button id="begin-btn">اضغط لبدء المسابقة</button>
+    </div>
+
+    <div id="lifeline-container" style="display: none;">
+        <div class="lifelines-top">
+            <button id="fifty-fifty" class="life-btn" title="حذف إجابتين">50:50</button>
+            <button id="call-friend" class="life-btn" title="اتصال بصديق">📞</button>
+        </div>
+    </div>
+
+    <div class="game-container" style="display: none;">
+        <div class="money-sidebar">
+            <ul id="money-list">
+                <li data-level="15">15 • 1,000,000</li>
+                <li data-level="14">14 • 500,000</li>
+                <li data-level="13">13 • 250,000</li>
+                <li data-level="12">12 • 125,000</li>
+                <li data-level="11">11 • 64,000</li>
+                <li data-level="10" class="safe-zone">10 • 32,000</li>
+                <li data-level="9">9 • 16,000</li>
+                <li data-level="8">8 • 8,000</li>
+                <li data-level="7">7 • 4,000</li>
+                <li data-level="6">6 • 2,000</li>
+                <li data-level="5" class="safe-zone">5 • 1,000</li>
+                <li data-level="4">4 • 500</li>
+                <li data-level="3">3 • 300</li>
+                <li data-level="2">2 • 200</li>
+                <li data-level="1">1 • 100</li>
+                <li id="zero-point" class="active">0 • 0</li>
+            </ul>
+        </div>
+
+        <div class="quiz-section">
+            <div class="question-box">
+                <p id="question-text">جاري التحميل...</p>
+            </div>
+            <div class="answers-grid">
+                <button class="answer-btn" id="btn-0"><span class="label">أ:</span> <span class="ans-text"></span></button>
+                <button class="answer-btn" id="btn-1"><span class="label">ب:</span> <span class="ans-text"></span></button>
+                <button class="answer-btn" id="btn-2"><span class="label">ج:</span> <span class="ans-text"></span></button>
+                <button class="answer-btn" id="btn-3"><span class="label">د:</span> <span class="ans-text"></span></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="friend-modal" class="modal">
+        <div class="modal-content">
+            <h3>جاري الاتصال بصديق...</h3>
+            <div id="timer-circle">30</div>
+            <p id="friend-advice"></p>
+            <button id="close-modal">تم</button>
+        </div>
+    </div>
+
+    <button id="mute-toggle" class="mute-fixed">🔊</button>
+
+    <audio id="Starting" src="sounds/starting.mp3"></audio>
+    <audio id="Waiting" src="sounds/waiting.mp3" loop></audio>
+    <audio id="Focus" src="sounds/focus.mp3" loop></audio>
+    <audio id="Correct" src="sounds/correct.mp3"></audio>
+    <audio id="Wrong" src="sounds/wrong.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
